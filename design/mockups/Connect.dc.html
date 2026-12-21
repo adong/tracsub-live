@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Connect an account</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#00727e;text-decoration:none}a:hover{color:#005f69}
+.card{background:#ffffff;border-radius:12px;box-shadow:0 1px 2px rgba(52,72,88,.06),0 6px 20px rgba(52,72,88,.06)}
+.row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #e0e4e8;color:#344858}
+.row:last-child{border-bottom:0}
+.mono{flex:none;width:40px;height:40px;border-radius:8px;background:#dff3f5;color:#005f69;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px}
+.badge{display:inline-flex;font-size:12px;line-height:16px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;line-height:16px;font-weight:600;color:#5a6d80;padding-top:10px}
+.num{font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #f5f7fa; font-family: 'Lato', system-ui, sans-serif; color: #344858; display: flex; flex-direction: column; overflow: hidden; position: relative">
+<main style="flex: 1; min-height: 0; overflow: hidden; padding: 12px 20px 0; display: flex; flex-direction: column; gap: 16px">
+<div style="flex: none; display: flex"><a href="Main.dc.html" aria-label="Close" style="flex: none; width: 44px; height: 44px; margin-left: -10px; display: flex; align-items: center; justify-content: center; color: #344858"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+</div>
+<div style="flex: none; display: flex; flex-direction: column; gap: 8px">
+<h1 style="margin: 0; font-size: 24px; line-height: 32px; font-weight: 700; letter-spacing: -0.01em">Find your subscriptions automatically</h1>
+<p style="margin: 0; font-size: 15px; line-height: 22px; color: #5a6d80">Connect where you pay. Tracsub finds every recurring charge and keeps your list up to date.</p>
+</div>
+<div style="flex: none; display: flex; flex-direction: column; gap: 12px">
+<a href="Connect-bank.dc.html" class="card" style="display: flex; align-items: flex-start; gap: 12px; padding: 16px; border: 2px solid #007f8b; color: #344858">
+<span class="mono" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#005f69" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg></span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 15px; line-height: 22px; font-weight: 600">Bank or card <span class="badge" style="background: #dff3f5; color: #005f69">Recommended</span></span><span style="font-size: 13px; line-height: 18px; color: #5a6d80">Finds anything you pay for with a card or bank account.</span></span>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5a6d80" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M9 6l6 6-6 6"/></svg>
+</a>
+<a href="Connect-bank.dc.html" class="card" style="display: flex; align-items: flex-start; gap: 12px; padding: 16px; border: 1px solid #e0e4e8; color: #344858">
+<span class="mono" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#005f69" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg></span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 15px; line-height: 22px; font-weight: 600">Email</span><span style="font-size: 13px; line-height: 18px; color: #5a6d80">Catches free trials and receipts before the first charge.</span></span>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5a6d80" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M9 6l6 6-6 6"/></svg>
+</a>
+<a href="Add.dc.html" class="card" style="display: flex; align-items: flex-start; gap: 12px; padding: 16px; border: 1px solid #e0e4e8; color: #344858">
+<span class="mono" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#005f69" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg></span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 15px; line-height: 22px; font-weight: 600">Add one manually</span><span style="font-size: 13px; line-height: 18px; color: #5a6d80">For cash, checks or anything we miss.</span></span>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5a6d80" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M9 6l6 6-6 6"/></svg>
+</a>
+</div>
+<ul style="flex: none; list-style: none; margin: 0; padding: 16px; border-radius: 10px; background: #eef2f5; display: flex; flex-direction: column; gap: 12px">
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00727e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span style="font-size: 13px; line-height: 18px; color: #344858">You sign in on your bank's own page. Tracsub never sees or stores your password.</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00727e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span style="font-size: 13px; line-height: 18px; color: #344858">Read-only. Tracsub can't move money or make payments.</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00727e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M9 15l6-6"/><path d="M11 6l1.5-1.5a4 4 0 0 1 5.7 5.7L17 11.5M7 12.5l-1.5 1.5a4 4 0 0 0 5.7 5.7L13 18"/></svg><span style="font-size: 13px; line-height: 18px; color: #344858">Disconnect any account in Settings at any time.</span></li>
+</ul>
+</main>
+<div style="flex: none; padding: 12px 20px 24px; background: #f5f7fa">
+<a href="Connect-bank.dc.html" style="height: 44px; border-radius: 8px; background: #007f8b; color: #ffffff; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center">Connect a bank or card</a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

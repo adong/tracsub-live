@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tracsub settings (web)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#00727e;text-decoration:none}a:hover{color:#005f69}
+.card{background:#ffffff;border-radius:12px;box-shadow:0 1px 2px rgba(52,72,88,.06),0 6px 20px rgba(52,72,88,.06)}
+.mono{flex:none;width:36px;height:36px;border-radius:8px;background:#dff3f5;color:#005f69;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.badge{display:inline-flex;font-size:12px;line-height:16px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.num{font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.nav{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 12px;border-radius:8px;color:#5a6d80;font-size:15px;font-weight:600}
+.nav[aria-current]{background:#dff3f5;color:#005f69}
+th{text-align:left;font-size:12px;line-height:16px;font-weight:600;color:#5a6d80;padding:10px 12px;border-bottom:1px solid #e0e4e8;white-space:nowrap}
+td{font-size:14px;line-height:20px;padding:12px;border-bottom:1px solid #e0e4e8;white-space:nowrap}
+</style>
+</helmet>
+<div style="min-height: 900px; box-sizing: border-box; background: #f5f7fa; font-family: 'Lato', system-ui, sans-serif; color: #344858; display: flex; flex-wrap: wrap; align-items: stretch">
+<aside style="flex: 1 1 248px; max-width: 100%; box-sizing: border-box; background: #ffffff; border-right: 1px solid #e0e4e8; padding: 24px 16px; display: flex; flex-direction: column; gap: 24px">
+<div style="padding: 0 12px"><span style="font-size: 20px; line-height: 28px; font-weight: 700; letter-spacing: -0.01em; color: #344858; display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 14px; height: 14px; border-radius: 4px; background: #009cac"></span>Tracsub</span></div>
+<nav aria-label="Main" style="display: flex; flex-direction: column; gap: 4px">
+<a class="nav" href="Web-dashboard.dc.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="3" y="3" width="7" height="9" rx="2"/><rect x="14" y="3" width="7" height="5" rx="2"/><rect x="14" y="12" width="7" height="9" rx="2"/><rect x="3" y="16" width="7" height="5" rx="2"/></svg><span>Dashboard</span></a>
+<a class="nav" href="Web-subscriptions.dc.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h10M7 17h6"/></svg><span>Subscriptions</span></a>
+<a class="nav" href="Web-reminders.dc.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span>Reminders</span><span style="margin-left: auto; min-width: 20px; height: 20px; border-radius: 999px; background: #b3352f; color: #ffffff; font-size: 11px; line-height: 20px; font-weight: 700; text-align: center">4</span></a>
+<a class="nav" href="Web-activity.dc.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Activity</span></a>
+<a class="nav" href="Web-deals.dc.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="8" cy="8" r="1.5"/></svg><span>Deals and offers</span></a>
+<a class="nav" href="Web-settings.dc.html" aria-current="page"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span>Settings</span></a>
+</nav>
+<a href="Web-add-accounts.dc.html" style="height: 44px; border-radius: 8px; background: #007f8b; color: #ffffff; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"/></svg>Add subscriptions</a>
+<div style="margin-top: auto; display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 8px; background: #eef2f5">
+<span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 999px; background: #344858; color: #64d8ac; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">DR</span>
+<span style="display: flex; flex-direction: column"><span style="font-size: 14px; line-height: 20px; font-weight: 600">David R.</span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">Synced 2 min ago · 2 accounts</span></span>
+</div>
+</aside>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 24px 32px 48px"><div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap">
+<form role="search" style="flex: 1 1 280px; max-width: 480px; margin: 0"><label for="web-q" class="sr">Search subscriptions</label>
+<div style="height: 44px; box-sizing: border-box; border: 1px solid #76869a; border-radius: 8px; background: #ffffff; display: flex; align-items: center; gap: 8px; padding: 0 14px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5a6d80" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="web-q" type="search" placeholder="Search subscriptions" style="flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font: inherit; font-size: 15px; color: #344858"></div></form>
+<a href="Web-reminders.dc.html" aria-label="Reminders, 4 new" style="margin-left: auto; position: relative; width: 44px; height: 44px; box-sizing: border-box; border-radius: 999px; background: #ffffff; border: 1px solid #e0e4e8; color: #344858; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span aria-hidden="true" style="position: absolute; top: -2px; right: -2px; min-width: 18px; height: 18px; border-radius: 999px; background: #b3352f; color: #ffffff; font-size: 11px; line-height: 18px; font-weight: 700; text-align: center">4</span></a>
+</div>
+<div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap"><div><h1 style="margin: 0; font-size: 28px; line-height: 36px; font-weight: 700; letter-spacing: -0.02em">Settings</h1><span style="font-size: 13px; line-height: 18px; font-weight: 500; color: #5a6d80">Manage your profile, connections and reminders</span></div></div>
+<nav aria-label="Settings sections" style="display: flex; gap: 24px; border-bottom: 1px solid #e0e4e8; flex-wrap: wrap"><a href="#profile" style="height: 44px; padding: 0 4px; display: flex; align-items: center; font-size: 15px; font-weight: 600; color: #5a6d80; border-bottom: 2px solid transparent">Profile</a><a href="#connected accounts" aria-current="page" style="height: 44px; padding: 0 4px; display: flex; align-items: center; font-size: 15px; font-weight: 600; color: #00727e; border-bottom: 2px solid #00727e">Connected accounts</a><a href="#reminders" style="height: 44px; padding: 0 4px; display: flex; align-items: center; font-size: 15px; font-weight: 600; color: #5a6d80; border-bottom: 2px solid transparent">Reminders</a><a href="#security" style="height: 44px; padding: 0 4px; display: flex; align-items: center; font-size: 15px; font-weight: 600; color: #5a6d80; border-bottom: 2px solid transparent">Security</a></nav>
+<div style="display: flex; gap: 24px; flex-wrap: wrap; align-items: flex-start">
+<div style="flex: 2 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<section class="card" style="padding: 20px 24px; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 4px"><h2 style="margin: 0; font-size: 18px; line-height: 26px; font-weight: 600">Banks and cards</h2><a href="Web-add-accounts.dc.html" style="height: 44px; box-sizing: border-box; padding: 0 20px; border-radius: 8px; background: #ffffff; color: #344858; border: 1px solid #76869a; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"/></svg>Link a bank or card</a>
+</div>
+<p style="margin: 0 0 4px; font-size: 13px; line-height: 18px; color: #5a6d80">Read-only. Tracsub spots recurring charges and can't move money.</p>
+<div style="display: flex; align-items: center; gap: 12px; min-height: 64px; border-bottom: 1px solid #e0e4e8; flex-wrap: wrap"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #1f3a5f; color: #ffffff; font-weight: 700; display: flex; align-items: center; justify-content: center">H</span><span style="flex: 1 1 200px; display: flex; flex-direction: column"><span style="font-size: 15px; line-height: 22px; font-weight: 600">Harbor Bank checking ending 0921</span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">Synced 2 min ago · 4 subscriptions found</span></span><span class="badge" style="background: #dff3f5; color: #005f69">Connected</span><button type="button" style="height: 36px; padding: 0 14px; border-radius: 10px; border: 1px solid #76869a; background: #ffffff; font: inherit; font-size: 13px; font-weight: 600; color: #344858">Disconnect</button></div>
+
+<div style="display: flex; align-items: center; gap: 12px; min-height: 64px; border-bottom: 1px solid #e0e4e8; flex-wrap: wrap"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #344858; color: #ffffff; font-weight: 700; display: flex; align-items: center; justify-content: center">V</span><span style="flex: 1 1 200px; display: flex; flex-direction: column"><span style="font-size: 15px; line-height: 22px; font-weight: 600">Visa ending 4417</span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">Synced 2 min ago · 10 subscriptions found</span></span><span class="badge" style="background: #dff3f5; color: #005f69">Connected</span><button type="button" style="height: 36px; padding: 0 14px; border-radius: 10px; border: 1px solid #76869a; background: #ffffff; font: inherit; font-size: 13px; font-weight: 600; color: #344858">Disconnect</button></div>
+
+</section>
+<section class="card" style="padding: 20px 24px; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 4px"><h2 style="margin: 0; font-size: 18px; line-height: 26px; font-weight: 600">Connected services</h2><a href="Web-add-accounts.dc.html" style="height: 44px; box-sizing: border-box; padding: 0 20px; border-radius: 8px; background: #ffffff; color: #344858; border: 1px solid #76869a; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"/></svg>Add a service</a>
+</div>
+<p style="margin: 0 0 4px; font-size: 13px; line-height: 18px; color: #5a6d80">Signed in on each service's own page. Remove access here or in that service's settings.</p>
+<div style="display: flex; align-items: center; gap: 12px; min-height: 64px; border-bottom: 1px solid #e0e4e8; flex-wrap: wrap"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #344858; color: #ffffff; font-weight: 700; display: flex; align-items: center; justify-content: center">S</span><span style="flex: 1 1 200px; display: flex; flex-direction: column"><span style="font-size: 15px; line-height: 22px; font-weight: 600">Streamly</span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">Plan and billing access · Allowed Dec 9</span></span><span class="badge" style="background: #dff3f5; color: #005f69">Connected</span><button type="button" style="height: 36px; padding: 0 14px; border-radius: 10px; border: 1px solid #76869a; background: #ffffff; font: inherit; font-size: 13px; font-weight: 600; color: #344858">Disconnect</button></div>
+
+<div style="display: flex; align-items: center; gap: 12px; min-height: 64px; border-bottom: 1px solid #e0e4e8; flex-wrap: wrap"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #00727e; color: #ffffff; font-weight: 700; display: flex; align-items: center; justify-content: center">T</span><span style="flex: 1 1 200px; display: flex; flex-direction: column"><span style="font-size: 15px; line-height: 22px; font-weight: 600">Tunebox</span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">Plan and billing access · Allowed Nov 11</span></span><span class="badge" style="background: #dff3f5; color: #005f69">Connected</span><button type="button" style="height: 36px; padding: 0 14px; border-radius: 10px; border: 1px solid #76869a; background: #ffffff; font: inherit; font-size: 13px; font-weight: 600; color: #344858">Disconnect</button></div>
+
+<div style="display: flex; align-items: center; gap: 12px; min-height: 64px; border-bottom: 1px solid #e0e4e8; flex-wrap: wrap"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #2860ac; color: #ffffff; font-weight: 700; display: flex; align-items: center; justify-content: center">C</span><span style="flex: 1 1 200px; display: flex; flex-direction: column"><span style="font-size: 15px; line-height: 22px; font-weight: 600">CloudNest</span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">Plan and billing access · Allowed Oct 3</span></span><span class="badge" style="background: #dff3f5; color: #005f69">Connected</span><button type="button" style="height: 36px; padding: 0 14px; border-radius: 10px; border: 1px solid #76869a; background: #ffffff; font: inherit; font-size: 13px; font-weight: 600; color: #344858">Disconnect</button></div>
+
+</section>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<section class="card" style="padding: 20px 24px; display: flex; flex-direction: column; gap: 4px">
+<h2 style="margin: 0 0 4px; font-size: 18px; line-height: 26px; font-weight: 600">Email receipts</h2>
+<p style="margin: 0 0 4px; font-size: 13px; line-height: 18px; color: #5a6d80">Finds free trials before the first charge.</p>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; border-bottom: 1px solid #e0e4e8"><span style="display: flex; flex-direction: column"><span id="s-mail" style="font-size: 14px; line-height: 20px; font-weight: 600">Scan david@example.com</span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">Only receipts and trial emails are read</span></span><button type="button" role="switch" aria-checked="true" aria-labelledby="s-mail" style="flex: none; position: relative; width: 48px; height: 28px; border-radius: 999px; border: 1px solid #007f8b; background: #007f8b; padding: 0"><span style="position: absolute; top: 3px; width: 20px; height: 20px; border-radius: 999px; left: 23px; background: #ffffff"></span></button></div>
+
+</section>
+<section class="card" style="padding: 20px 24px; display: flex; flex-direction: column; gap: 4px">
+<h2 style="margin: 0 0 4px; font-size: 18px; line-height: 26px; font-weight: 600">Data and privacy</h2>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; border-bottom: 1px solid #e0e4e8"><span style="display: flex; flex-direction: column"><span id="s-deals" style="font-size: 14px; line-height: 20px; font-weight: 600">Show deals and offers</span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">Based on the plans you already have</span></span><button type="button" role="switch" aria-checked="true" aria-labelledby="s-deals" style="flex: none; position: relative; width: 48px; height: 28px; border-radius: 999px; border: 1px solid #007f8b; background: #007f8b; padding: 0"><span style="position: absolute; top: 3px; width: 20px; height: 20px; border-radius: 999px; left: 23px; background: #ffffff"></span></button></div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; border-bottom: 1px solid #e0e4e8"><span style="display: flex; flex-direction: column"><span id="s-share" style="font-size: 14px; line-height: 20px; font-weight: 600">Help improve Tracsub</span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">Share anonymous usage data</span></span><button type="button" role="switch" aria-checked="false" aria-labelledby="s-share" style="flex: none; position: relative; width: 48px; height: 28px; border-radius: 999px; border: 1px solid #76869a; background: #eef2f5; padding: 0"><span style="position: absolute; top: 3px; width: 20px; height: 20px; border-radius: 999px; left: 3px; background: #76869a"></span></button></div>
+
+<div style="display: flex; gap: 12px; flex-wrap: wrap; padding-top: 12px"><a href="#export" style="height: 44px; box-sizing: border-box; padding: 0 20px; border-radius: 8px; background: #ffffff; color: #344858; border: 1px solid #76869a; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px">Download my data</a>
+<a href="#delete" style="height: 44px; box-sizing: border-box; padding: 0 20px; border-radius: 8px; background: #fde7e6; color: #b3352f; border: 1px solid #fde7e6; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px">Delete account</a>
+</div>
+</section>
+</div>
+</div>
+</div></main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tracsub price alert</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#00727e;text-decoration:none}a:hover{color:#005f69}
+.card{background:#ffffff;border-radius:12px;box-shadow:0 1px 2px rgba(52,72,88,.06),0 6px 20px rgba(52,72,88,.06)}
+.row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #e0e4e8;color:#344858}
+.row:last-child{border-bottom:0}
+.mono{flex:none;width:40px;height:40px;border-radius:8px;background:#dff3f5;color:#005f69;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px}
+.badge{display:inline-flex;font-size:12px;line-height:16px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;line-height:16px;font-weight:600;color:#5a6d80;padding-top:10px}
+.num{font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #f5f7fa; font-family: 'Lato', system-ui, sans-serif; color: #344858; display: flex; flex-direction: column; overflow: hidden; position: relative">
+<main style="flex: 1; min-height: 0; overflow: hidden; padding: 12px 20px 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: center"><a href="Activity.dc.html" aria-label="Back" style="flex: none; width: 44px; height: 44px; margin-left: -10px; display: flex; align-items: center; justify-content: center; color: #344858">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+</a></div>
+<div style="display: flex; align-items: center; gap: 16px">
+<span class="mono" aria-hidden="true" style="width: 56px; height: 56px; border-radius: 8px; font-size: 22px">F</span>
+<div style="display: flex; flex-direction: column; gap: 4px; align-items: flex-start">
+<span class="badge" style="background: #fde7e6; color: #b3352f">Price going up</span>
+<h1 style="margin: 0; font-size: 22px; line-height: 30px; font-weight: 700; letter-spacing: -0.01em">FitLoop is raising its price</h1>
+</div>
+</div>
+<section class="card" aria-label="Price change" style="padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 12px">
+<span style="display: flex; flex-direction: column"><span style="font-size: 12px; line-height: 16px; font-weight: 600; color: #5a6d80">Now</span><span class="num" style="font-size: 20px; line-height: 28px; font-weight: 600; color: #5a6d80; text-decoration: line-through">$11.99</span></span>
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5a6d80" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+<span style="display: flex; flex-direction: column"><span style="font-size: 12px; line-height: 16px; font-weight: 600; color: #5a6d80">From Dec 15</span><span class="num" style="font-size: 28px; line-height: 36px; font-weight: 700">$12.99<span style="font-size: 14px; font-weight: 500; color: #5a6d80"> /mo</span></span></span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<span style="background: #fde7e6; border-radius: 8px; padding: 8px 10px; display: flex; flex-direction: column"><span class="num" style="font-size: 15px; line-height: 22px; font-weight: 700; color: #b3352f">+$1.00</span><span style="font-size: 12px; line-height: 16px; color: #344858">a month</span></span>
+<span style="background: #fde7e6; border-radius: 8px; padding: 8px 10px; display: flex; flex-direction: column"><span class="num" style="font-size: 15px; line-height: 22px; font-weight: 700; color: #b3352f">+8%</span><span style="font-size: 12px; line-height: 16px; color: #344858">increase</span></span>
+<span style="background: #fde7e6; border-radius: 8px; padding: 8px 10px; display: flex; flex-direction: column"><span class="num" style="font-size: 15px; line-height: 22px; font-weight: 700; color: #b3352f">+$12</span><span style="font-size: 12px; line-height: 16px; color: #344858">a year</span></span>
+</div>
+<span style="font-size: 12px; line-height: 16px; color: #5a6d80">Found in FitLoop's email on Nov 30. Your next payment, on Dec 15, is the first at the new price.</span>
+</section>
+<section class="card" aria-labelledby="hist-h" style="padding: 12px 16px 4px">
+<h2 id="hist-h" style="margin: 0 0 4px; font-size: 15px; line-height: 22px; font-weight: 600">Price history <span style="font-size: 12px; font-weight: 600; color: #b3352f">· up 30% since you joined</span></h2>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: center; gap: 12px; min-height: 40px; border-bottom: 1px solid #e0e4e8"><span style="width: 10px; height: 10px; border-radius: 999px; flex: none; background: #76869a"></span><span style="flex: 1; font-size: 14px; line-height: 20px; font-weight: 500">Jan 2025</span><span style="font-size: 12px; line-height: 16px; font-weight: 600; color: #5a6d80">When you joined</span><span class="num" style="width: 64px; text-align: right; font-size: 15px; line-height: 22px; font-weight: 600">$9.99</span></li><li style="display: flex; align-items: center; gap: 12px; min-height: 40px; border-bottom: 1px solid #e0e4e8"><span style="width: 10px; height: 10px; border-radius: 999px; flex: none; background: #76869a"></span><span style="flex: 1; font-size: 14px; line-height: 20px; font-weight: 500">Mar 2026</span><span style="font-size: 12px; line-height: 16px; font-weight: 600; color: #5a6d80">+$2.00</span><span class="num" style="width: 64px; text-align: right; font-size: 15px; line-height: 22px; font-weight: 600">$11.99</span></li><li style="display: flex; align-items: center; gap: 12px; min-height: 40px; border-bottom: 0"><span style="width: 10px; height: 10px; border-radius: 999px; flex: none; background: #b3352f"></span><span style="flex: 1; font-size: 14px; line-height: 20px; font-weight: 700">Dec 15, 2026</span><span style="font-size: 12px; line-height: 16px; font-weight: 600; color: #5a6d80">+$1.00</span><span class="num" style="width: 64px; text-align: right; font-size: 15px; line-height: 22px; font-weight: 600">$12.99</span></li></ul>
+</section>
+<div class="card" style="padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<span style="display: flex; flex-direction: column"><span id="pa-label" style="font-size: 15px; line-height: 22px; font-weight: 600">Price alerts</span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">Any increase of $1 or more</span></span>
+<button type="button" role="switch" aria-checked="true" aria-labelledby="pa-label" style="flex: none; position: relative; width: 48px; height: 28px; border-radius: 999px; border: 1px solid #007f8b; background: #007f8b; padding: 0"><span style="position: absolute; top: 3px; width: 20px; height: 20px; border-radius: 999px; left: 23px; background: #ffffff"></span></button>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; gap: 8px"><a href="Activity.dc.html" style="flex: 1; height: 44px; box-sizing: border-box; padding: 0 16px; border-radius: 8px; background: #ffffff; color: #344858; border: 1px solid #76869a; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px">Keep at $12.99</a>
+<a href="Change-plan.dc.html" style="flex: 1; height: 44px; box-sizing: border-box; padding: 0 16px; border-radius: 8px; background: #007f8b; color: #ffffff; border: 1px solid #007f8b; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px">Compare plans</a>
+</div>
+<a href="Confirm-cancel.dc.html" style="height: 44px; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 600; color: #b3352f">Cancel before Dec 15</a>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

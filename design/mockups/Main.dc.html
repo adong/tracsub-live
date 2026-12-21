@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tracsub dashboard</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#00727e;text-decoration:none}a:hover{color:#005f69}
+.card{background:#ffffff;border-radius:12px;box-shadow:0 1px 2px rgba(52,72,88,.06),0 6px 20px rgba(52,72,88,.06)}
+.row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #e0e4e8;color:#344858}
+.row:last-child{border-bottom:0}
+.mono{flex:none;width:40px;height:40px;border-radius:8px;background:#dff3f5;color:#005f69;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px}
+.badge{display:inline-flex;font-size:12px;line-height:16px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;line-height:16px;font-weight:600;color:#5a6d80;padding-top:10px}
+.num{font-variant-numeric:tabular-nums}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #f5f7fa; font-family: 'Lato', system-ui, sans-serif; color: #344858; display: flex; flex-direction: column; overflow: hidden">
+<main style="flex: 1; min-height: 0; overflow: hidden; padding: 24px 20px 0; display: flex; flex-direction: column; gap: 16px">
+<header style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<div style="display: flex; flex-direction: column">
+<a href="Accounts.dc.html" style="font-size: 12px; line-height: 16px; font-weight: 500; color: #5a6d80">Synced 2 min ago · 2 accounts</a>
+<h1 style="margin: 0; font-size: 24px; line-height: 32px; font-weight: 700; letter-spacing: -0.01em">Hi, David</h1>
+</div>
+<div style="flex: none; display: flex; gap: 8px">
+<a href="Reminders.dc.html" aria-label="Reminders, 4 new" style="position: relative; flex: none; width: 44px; height: 44px; border-radius: 999px; background: #ffffff; border: 1px solid #e0e4e8; box-sizing: border-box; color: #344858; display: flex; align-items: center; justify-content: center">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+<span aria-hidden="true" style="position: absolute; top: -2px; right: -2px; min-width: 18px; height: 18px; border-radius: 999px; background: #b3352f; color: #ffffff; font-size: 11px; line-height: 18px; font-weight: 700; text-align: center">4</span>
+</a>
+<a href="Connect.dc.html" aria-label="Add subscriptions" style="flex: none; width: 44px; height: 44px; border-radius: 999px; background: #dff3f5; color: #005f69; display: flex; align-items: center; justify-content: center">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+</a>
+<a href="Settings.dc.html" aria-label="Settings and account" style="flex: none; width: 44px; height: 44px; border-radius: 999px; background: #344858; color: #64d8ac; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700">DR</a>
+</div>
+</header>
+<section style="background: #64d8ac; color: #344858; border-radius: 12px; padding: 20px 24px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 13px; line-height: 18px; font-weight: 600">Monthly spend</span>
+<span class="num" style="font-size: 40px; line-height: 44px; font-weight: 700; letter-spacing: -0.02em">$142.86</span>
+<span style="font-size: 13px; line-height: 18px; font-weight: 500">$1,714 a year · 15 subscriptions</span>
+</section>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div class="card" style="padding: 16px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 13px; line-height: 18px; font-weight: 600; color: #5a6d80">Due this week</span>
+<span class="num" style="font-size: 24px; line-height: 32px; font-weight: 700">$43.47</span>
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; color: #9a5b00">3 payments</span>
+</div>
+<div class="card" style="padding: 16px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 13px; line-height: 18px; font-weight: 600; color: #5a6d80">Free trials</span>
+<span class="num" style="font-size: 24px; line-height: 32px; font-weight: 700">2</span>
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; color: #9a5b00">1 ends in 2 days</span>
+</div>
+</div>
+<div role="status" style="background: #fdf3d8; border-radius: 10px; padding: 14px 16px; display: flex; align-items: center; gap: 12px">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9a5b00" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column">
+<span style="font-size: 15px; line-height: 22px; font-weight: 600">Tunebox trial ends in 2 days</span>
+<span style="font-size: 13px; line-height: 18px; color: #5a6d80">You'll be charged $16.99 on Dec 11.</span>
+</div>
+<a href="Details.dc.html" style="flex: none; font-size: 13px; line-height: 18px; font-weight: 700; color: #9a5b00; padding: 12px 0">Review</a>
+</div>
+<div style="display: flex; align-items: baseline; justify-content: space-between">
+<h2 style="margin: 0; font-size: 18px; line-height: 26px; font-weight: 600">Due soon</h2>
+<a href="Reminders.dc.html" style="font-size: 13px; line-height: 18px; font-weight: 600">See all</a>
+</div>
+<div class="card" style="padding: 4px 16px">
+<a class="row" href="Details.dc.html">
+<span class="mono" aria-hidden="true">S</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column"><span style="font-size: 15px; line-height: 22px; font-weight: 600">Streamly</span><span style="font-size: 12px; line-height: 16px; font-weight: 500; color: #5a6d80">Premium · Dec 12</span></span>
+<span style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px"><span class="num" style="font-size: 15px; line-height: 22px; font-weight: 600">$15.49<span style="font-size: 12px; font-weight: 500; color: #5a6d80"> /mo</span></span><span class="badge" style="background: #fdf3d8; color: #9a5b00">In 3 days</span></span>
+</a>
+<a class="row" href="Details.dc.html">
+<span class="mono" aria-hidden="true">F</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column"><span style="font-size: 15px; line-height: 22px; font-weight: 600">Freshcrate</span><span style="font-size: 12px; line-height: 16px; font-weight: 500; color: #5a6d80">Weekly box · Dec 14</span></span>
+<span style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px"><span class="num" style="font-size: 15px; line-height: 22px; font-weight: 600">$14.99<span style="font-size: 12px; font-weight: 500; color: #5a6d80"> /wk</span></span><span class="badge" style="background: #eef2f5; color: #5a6d80">In 5 days</span></span>
+</a>
+<a class="row" href="Details.dc.html">
+<span class="mono" aria-hidden="true">F</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column"><span style="font-size: 15px; line-height: 22px; font-weight: 600">FitLoop</span><span style="font-size: 12px; line-height: 16px; font-weight: 500; color: #5a6d80">Monthly · Dec 15</span></span>
+<span style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px"><span class="num" style="font-size: 15px; line-height: 22px; font-weight: 600">$12.99<span style="font-size: 12px; font-weight: 500; color: #5a6d80"> /mo</span></span><span class="badge" style="background: #eef2f5; color: #5a6d80">In 6 days</span></span>
+</a>
+</div>
+</main>
+<nav aria-label="Main" style="flex: none; height: 84px; box-sizing: border-box; background: #ffffff; border-top: 1px solid #e0e4e8; display: flex; padding: 0 4px 24px">
+<a class="tab" href="Main.dc.html" aria-current="page" style="color: #00727e">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>
+<span>Home</span>
+</a>
+<a class="tab" href="Subscriptions.dc.html">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h10M7 17h6"/></svg>
+<span>Subscriptions</span>
+</a>
+<a class="tab" href="Activity.dc.html">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+<span>Activity</span>
+</a>
+<a class="tab" href="Deals.dc.html">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="8" cy="8" r="1.5"/></svg>
+<span>Deals</span>
+</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

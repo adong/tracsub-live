@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Finding your subscriptions</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#00727e;text-decoration:none}a:hover{color:#005f69}
+.card{background:#ffffff;border-radius:12px;box-shadow:0 1px 2px rgba(52,72,88,.06),0 6px 20px rgba(52,72,88,.06)}
+.row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #e0e4e8;color:#344858}
+.row:last-child{border-bottom:0}
+.mono{flex:none;width:40px;height:40px;border-radius:8px;background:#dff3f5;color:#005f69;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px}
+.badge{display:inline-flex;font-size:12px;line-height:16px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;line-height:16px;font-weight:600;color:#5a6d80;padding-top:10px}
+.num{font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #f5f7fa; font-family: 'Lato', system-ui, sans-serif; color: #344858; display: flex; flex-direction: column; overflow: hidden; position: relative">
+<main style="flex: 1; min-height: 0; padding: 72px 24px 0; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
+<div role="img" aria-label="62 percent done" style="flex: none; position: relative; width: 148px; height: 148px">
+<svg width="148" height="148" viewBox="0 0 148 148" aria-hidden="true"><circle cx="74" cy="74" r="62" fill="none" stroke="#dff3f5" stroke-width="12"/><circle cx="74" cy="74" r="62" fill="none" stroke="#007f8b" stroke-width="12" stroke-linecap="round" stroke-dasharray="242 390" transform="rotate(-90 74 74)"/></svg>
+<span class="num" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 32px; font-weight: 700">11</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h1 style="margin: 0; font-size: 24px; line-height: 32px; font-weight: 700; letter-spacing: -0.01em">Finding your subscriptions</h1>
+<p style="margin: 0; font-size: 15px; line-height: 22px; color: #5a6d80">11 found so far, from 90 days of charges on 2 accounts.</p>
+</div>
+<ul class="card" aria-live="polite" style="align-self: stretch; list-style: none; margin: 0; padding: 8px 16px; text-align: left">
+<li style="display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 15px; line-height: 22px; font-weight: 600; color: #344858"><span style="flex: none; width: 24px; height: 24px; border-radius: 999px; background: #007f8b; color: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Connected Harbor Bank checking</span></li>
+<li style="display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 15px; line-height: 22px; font-weight: 600; color: #344858"><span style="flex: none; width: 24px; height: 24px; border-radius: 999px; background: #007f8b; color: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Connected Visa ending 4417</span></li>
+<li style="display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 15px; line-height: 22px; font-weight: 600; color: #344858"><span style="flex: none; width: 24px; height: 24px; box-sizing: border-box; border-radius: 999px; border: 3px solid #00727e; border-right-color: #dff3f5"></span><span>Spotting recurring charges</span></li>
+<li style="display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 15px; line-height: 22px; font-weight: 600; color: #5a6d80"><span style="flex: none; width: 24px; height: 24px; box-sizing: border-box; border-radius: 999px; border: 2px solid #76869a"></span><span>Checking for free trials</span></li>
+</ul>
+<p style="margin: 0; font-size: 13px; line-height: 18px; color: #5a6d80">Usually under a minute. You can leave this screen.</p>
+</main>
+<div style="flex: none; padding: 12px 20px 24px">
+<a href="Review.dc.html" style="height: 44px; border-radius: 8px; border: 1px solid #76869a; background: #ffffff; color: #344858; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center">Notify me when it's done</a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

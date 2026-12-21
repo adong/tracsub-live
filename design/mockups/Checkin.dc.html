@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tracsub monthly check-in</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#00727e;text-decoration:none}a:hover{color:#005f69}
+.card{background:#ffffff;border-radius:12px;box-shadow:0 1px 2px rgba(52,72,88,.06),0 6px 20px rgba(52,72,88,.06)}
+.row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #e0e4e8;color:#344858}
+.row:last-child{border-bottom:0}
+.mono{flex:none;width:40px;height:40px;border-radius:8px;background:#dff3f5;color:#005f69;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px}
+.badge{display:inline-flex;font-size:12px;line-height:16px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;line-height:16px;font-weight:600;color:#5a6d80;padding-top:10px}
+.num{font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #f5f7fa; font-family: 'Lato', system-ui, sans-serif; color: #344858; display: flex; flex-direction: column; overflow: hidden; position: relative">
+<main style="flex: 1; min-height: 0; overflow: hidden; padding: 12px 20px 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<a href="Main.dc.html" aria-label="Close" style="flex: none; width: 44px; height: 44px; margin-left: -10px; display: flex; align-items: center; justify-content: center; color: #344858"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+<span style="font-size: 13px; line-height: 18px; font-weight: 600; color: #5a6d80">Monthly check-in · 2 of 5</span>
+<a href="Main.dc.html" style="flex: none; min-width: 44px; height: 44px; display: flex; align-items: center; justify-content: flex-end; font-size: 15px; font-weight: 600">Skip</a>
+</div>
+<div role="progressbar" aria-label="Check-in progress" aria-valuemin="0" aria-valuemax="5" aria-valuenow="2" style="height: 6px; border-radius: 999px; background: #eef2f5; overflow: hidden; margin-top: -8px"><div style="width: 40%; height: 100%; border-radius: 999px; background: #007f8b"></div></div>
+<div style="display: flex; align-items: center; gap: 12px">
+<span class="mono" aria-hidden="true" style="width: 48px; height: 48px; border-radius: 8px; font-size: 20px">S</span>
+<span style="display: flex; flex-direction: column"><span style="font-size: 17px; line-height: 24px; font-weight: 700">Streamly</span><span class="num" style="font-size: 13px; line-height: 18px; color: #5a6d80">Premium · $15.49 a month</span></span>
+</div>
+<fieldset style="margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: 8px">
+<legend style="padding: 0; margin-bottom: 12px; font-size: 22px; line-height: 30px; font-weight: 700; letter-spacing: -0.01em">How much did you use Streamly in November?</legend>
+<label style="min-height: 56px; box-sizing: border-box; border-radius: 8px; border: 1px solid #76869a; background: #ffffff; padding: 0 16px; display: flex; align-items: center; gap: 12px"><input type="radio" name="use" class="sr"><span style="flex: none; width: 22px; height: 22px; box-sizing: border-box; border-radius: 999px; border: 2px solid #76869a; background: #ffffff"></span><span style="display: flex; flex-direction: column"><span style="font-size: 15px; line-height: 22px; font-weight: 600">A lot</span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">Most weeks</span></span></label>
+<label style="min-height: 56px; box-sizing: border-box; border-radius: 8px; border: 2px solid #007f8b; background: #dff3f5; padding: 0 16px; display: flex; align-items: center; gap: 12px"><input type="radio" name="use" class="sr" checked><span style="flex: none; width: 22px; height: 22px; box-sizing: border-box; border-radius: 999px; border: 7px solid #007f8b; background: #ffffff"></span><span style="display: flex; flex-direction: column"><span style="font-size: 15px; line-height: 22px; font-weight: 600">A little</span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">A few times</span></span></label>
+<label style="min-height: 56px; box-sizing: border-box; border-radius: 8px; border: 1px solid #76869a; background: #ffffff; padding: 0 16px; display: flex; align-items: center; gap: 12px"><input type="radio" name="use" class="sr"><span style="flex: none; width: 22px; height: 22px; box-sizing: border-box; border-radius: 999px; border: 2px solid #76869a; background: #ffffff"></span><span style="display: flex; flex-direction: column"><span style="font-size: 15px; line-height: 22px; font-weight: 600">Not at all</span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">Did not open it</span></span></label>
+</fieldset>
+<section style="background: #fdf3d8; border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 15px; line-height: 22px; font-weight: 700">Light use 3 months in a row</span>
+<span class="num" style="font-size: 13px; line-height: 18px; color: #344858">That's $46.47 since September. Streamly Basic is $7.99 a month and would save you about $90 a year.</span>
+</section>
+<div style="display: flex; gap: 8px"><a href="Main.dc.html" style="flex: 1; height: 44px; box-sizing: border-box; padding: 0 16px; border-radius: 8px; background: #ffffff; color: #344858; border: 1px solid #76869a; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px">Keep Premium</a>
+<a href="Change-plan.dc.html" style="flex: 1; height: 44px; box-sizing: border-box; padding: 0 16px; border-radius: 8px; background: #007f8b; color: #ffffff; border: 1px solid #007f8b; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px">Switch to Basic</a>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

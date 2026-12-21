@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sign in to Tracsub (web)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#00727e;text-decoration:none}a:hover{color:#005f69}
+.card{background:#ffffff;border-radius:12px;box-shadow:0 1px 2px rgba(52,72,88,.06),0 6px 20px rgba(52,72,88,.06)}
+.mono{flex:none;width:36px;height:36px;border-radius:8px;background:#dff3f5;color:#005f69;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.badge{display:inline-flex;font-size:12px;line-height:16px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.num{font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.nav{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 12px;border-radius:8px;color:#5a6d80;font-size:15px;font-weight:600}
+.nav[aria-current]{background:#dff3f5;color:#005f69}
+th{text-align:left;font-size:12px;line-height:16px;font-weight:600;color:#5a6d80;padding:10px 12px;border-bottom:1px solid #e0e4e8;white-space:nowrap}
+td{font-size:14px;line-height:20px;padding:12px;border-bottom:1px solid #e0e4e8;white-space:nowrap}
+</style>
+</helmet>
+<div style="min-height: 900px; box-sizing: border-box; background: #f5f7fa; font-family: 'Lato', system-ui, sans-serif; color: #344858; display: flex; flex-wrap: wrap; align-items: stretch">
+<section style="flex: 1 1 520px; box-sizing: border-box; background: #dff3f5; padding: 48px 56px; display: flex; flex-direction: column; gap: 40px; justify-content: space-between">
+<span style="font-size: 20px; line-height: 28px; font-weight: 700; letter-spacing: -0.01em; color: #344858; display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 14px; height: 14px; border-radius: 4px; background: #009cac"></span>Tracsub</span>
+<div aria-hidden="true" style="position: relative; height: 300px; max-width: 520px">
+<svg width="100%" height="300" viewBox="0 0 520 300" preserveAspectRatio="xMinYMid meet"><rect x="0" y="0" width="300" height="240" rx="24" fill="#ffffff"/><g transform="translate(10 0)"><rect x="40" y="60" width="90" height="14" rx="7" fill="#007f8b"/><rect x="140" y="60" width="50" height="14" rx="7" fill="#344858"/><rect x="40" y="96" width="56" height="14" rx="7" fill="#344858"/><rect x="106" y="96" width="120" height="14" rx="7" fill="#007f8b"/><rect x="40" y="132" width="150" height="14" rx="7" fill="#007f8b"/><rect x="200" y="132" width="36" height="14" rx="7" fill="#344858"/><rect x="40" y="168" width="70" height="14" rx="7" fill="#344858"/><rect x="120" y="168" width="80" height="14" rx="7" fill="#007f8b"/></g><rect x="320" y="40" width="180" height="260" rx="24" fill="#007f8b"/><rect x="350" y="200" width="120" height="28" rx="14" fill="#344858"/><rect x="40" y="260" width="96" height="28" rx="14" fill="#9a5b00"/></svg>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 520px">
+<h1 style="margin: 0; font-size: 40px; line-height: 46px; font-weight: 700; letter-spacing: -0.02em">Every subscription, one calm view</h1>
+<p style="margin: 0; font-size: 17px; line-height: 26px; color: #005f69">See what you pay for, get a heads-up before trials charge, and cancel or switch in a few clicks.</p>
+</div>
+</section>
+<main style="flex: 1 1 480px; box-sizing: border-box; padding: 48px 56px; display: flex; align-items: center; justify-content: center; background: #ffffff">
+<div style="width: 100%; max-width: 400px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 4px"><h2 style="margin: 0; font-size: 28px; line-height: 36px; font-weight: 700; letter-spacing: -0.02em">Welcome back</h2><p style="margin: 0; font-size: 15px; line-height: 22px; color: #5a6d80">Sign in to see what's due this week.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><a href="Web-dashboard.dc.html" style="height: 44px; box-sizing: border-box; padding: 0 20px; border-radius: 8px; background: #ffffff; color: #344858; border: 1px solid #76869a; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px">Continue with Apple</a>
+<a href="Web-dashboard.dc.html" style="height: 44px; box-sizing: border-box; padding: 0 20px; border-radius: 8px; background: #ffffff; color: #344858; border: 1px solid #76869a; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px">Continue with Google</a>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 500; color: #5a6d80"><span style="flex: 1; height: 1px; background: #e0e4e8"></span>or sign in with email<span style="flex: 1; height: 1px; background: #e0e4e8"></span></div>
+<form style="display: flex; flex-direction: column; gap: 16px; margin: 0">
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="w-email" style="font-size: 13px; line-height: 18px; font-weight: 600">Email</label><div style="height: 44px; box-sizing: border-box; border: 1px solid #76869a; border-radius: 8px; background: #ffffff; display: flex; align-items: center; padding: 0 6px 0 14px"><input id="w-email" type="email" value="david@example.com" style="flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font: inherit; font-size: 15px; color: #344858"></div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="w-pw" style="font-size: 13px; line-height: 18px; font-weight: 600">Password</label><div style="height: 44px; box-sizing: border-box; border: 1px solid #76869a; border-radius: 8px; background: #ffffff; display: flex; align-items: center; padding: 0 6px 0 14px"><input id="w-pw" type="password" value="mysecretpass" style="flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font: inherit; font-size: 15px; color: #344858"><button type="button" style="height: 36px; padding: 0 10px; border: 0; background: transparent; font: inherit; font-size: 13px; font-weight: 600; color: #00727e">Show</button></div></div>
+
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap"><label style="display: flex; align-items: center; gap: 8px; font-size: 13px; min-height: 44px"><input type="checkbox" checked style="width: 18px; height: 18px; margin: 0; accent-color: #00727e">Keep me signed in</label><a href="#forgot" style="font-size: 13px; font-weight: 600">Forgot password?</a></div>
+<a href="Web-dashboard.dc.html" style="height: 44px; box-sizing: border-box; padding: 0 20px; border-radius: 8px; background: #007f8b; color: #ffffff; border: 1px solid #007f8b; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px">Sign in</a>
+</form>
+<p style="margin: 0; text-align: center; font-size: 15px; line-height: 22px; color: #5a6d80">New to Tracsub? <a href="#signup" style="font-weight: 600">Create an account</a></p>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

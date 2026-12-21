@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Change Tunebox plan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#00727e;text-decoration:none}a:hover{color:#005f69}
+.card{background:#ffffff;border-radius:12px;box-shadow:0 1px 2px rgba(52,72,88,.06),0 6px 20px rgba(52,72,88,.06)}
+.row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #e0e4e8;color:#344858}
+.row:last-child{border-bottom:0}
+.mono{flex:none;width:40px;height:40px;border-radius:8px;background:#dff3f5;color:#005f69;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px}
+.badge{display:inline-flex;font-size:12px;line-height:16px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;line-height:16px;font-weight:600;color:#5a6d80;padding-top:10px}
+.num{font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #f5f7fa; font-family: 'Lato', system-ui, sans-serif; color: #344858; display: flex; flex-direction: column; overflow: hidden; position: relative">
+<main style="flex: 1; min-height: 0; overflow: hidden; padding: 12px 20px 0; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex"><a href="Details.dc.html" aria-label="Back" style="flex: none; width: 44px; height: 44px; margin-left: -10px; display: flex; align-items: center; justify-content: center; color: #344858">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h1 style="margin: 0; font-size: 24px; line-height: 32px; font-weight: 700; letter-spacing: -0.01em">Change your Tunebox plan</h1>
+<p style="margin: 0; font-size: 15px; line-height: 22px; color: #5a6d80">Your trial ends Dec 11. The new plan starts then.</p>
+</div>
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; min-width: 0">
+<legend class="sr">Choose a plan</legend>
+<label class="card" style="display: flex; align-items: center; gap: 12px; padding: 15px; border: 2px solid #00727e; cursor: pointer">
+<input type="radio" name="plan" value="ind" checked style="flex: none; width: 22px; height: 22px; margin: 0; accent-color: #00727e">
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 15px; line-height: 22px; font-weight: 600">Individual</span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">1 listener</span></span>
+<span class="num" style="font-size: 15px; line-height: 22px; font-weight: 600; white-space: nowrap">$10.99<span style="font-size: 12px; font-weight: 500; color: #5a6d80"> /mo</span></span>
+</label>
+<label class="card" style="display: flex; align-items: center; gap: 12px; padding: 16px; border: 1px solid #e0e4e8; cursor: pointer">
+<input type="radio" name="plan" value="duo" style="flex: none; width: 22px; height: 22px; margin: 0; accent-color: #00727e">
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 15px; line-height: 22px; font-weight: 600">Duo</span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">2 listeners</span></span>
+<span class="num" style="font-size: 15px; line-height: 22px; font-weight: 600; white-space: nowrap">$14.99<span style="font-size: 12px; font-weight: 500; color: #5a6d80"> /mo</span></span>
+</label>
+<label class="card" style="display: flex; align-items: center; gap: 12px; padding: 16px; border: 1px solid #e0e4e8; cursor: pointer">
+<input type="radio" name="plan" value="fam" style="flex: none; width: 22px; height: 22px; margin: 0; accent-color: #00727e">
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 15px; line-height: 22px; font-weight: 600">Family<span class="badge" style="background: #eef2f5; color: #5a6d80">Current</span></span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">Up to 6 listeners</span></span>
+<span class="num" style="font-size: 15px; line-height: 22px; font-weight: 600; white-space: nowrap">$16.99<span style="font-size: 12px; font-weight: 500; color: #5a6d80"> /mo</span></span>
+</label>
+<label class="card" style="display: flex; align-items: center; gap: 12px; padding: 16px; border: 1px solid #e0e4e8; cursor: pointer">
+<input type="radio" name="plan" value="famy" style="flex: none; width: 22px; height: 22px; margin: 0; accent-color: #00727e">
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 15px; line-height: 22px; font-weight: 600">Family yearly<span class="badge" style="background: #dff3f5; color: #005f69">Save $33.89</span></span><span style="font-size: 12px; line-height: 16px; color: #5a6d80">Up to 6 listeners, billed yearly</span></span>
+<span class="num" style="font-size: 15px; line-height: 22px; font-weight: 600; white-space: nowrap">$169.99<span style="font-size: 12px; font-weight: 500; color: #5a6d80"> /yr</span></span>
+</label>
+</fieldset>
+<p style="margin: 0; font-size: 12px; line-height: 16px; color: #5a6d80">Some services finish plan changes on their own site. If Tunebox does, we'll open it for you and update your list after.</p>
+</main>
+<div style="flex: none; padding: 16px 20px 24px; background: #ffffff; border-top: 1px solid #e0e4e8; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-size: 13px; line-height: 18px; font-weight: 600; color: #5a6d80">From Dec 11</span><span class="num" style="font-size: 18px; line-height: 26px; font-weight: 700">$10.99 a month</span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-size: 13px; line-height: 18px; font-weight: 600; color: #5a6d80">You save</span><span class="num" style="font-size: 15px; line-height: 22px; font-weight: 600; color: #00727e">$6.00 a month</span></div>
+<a href="Change-confirm.dc.html" style="height: 44px; border-radius: 8px; background: #007f8b; color: #ffffff; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center">Switch to Individual</a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
