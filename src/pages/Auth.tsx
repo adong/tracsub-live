@@ -35,8 +35,8 @@ export function Welcome() {
   const { session } = useStore()
   if (session.signedIn && session.onboarded) return <Navigate to="/" replace />
   return (
-    <FlowLayout title="Welcome">
-      <div className="flex flex-1 flex-col justify-center gap-8 py-6">
+    <FlowLayout title="Welcome" card>
+      <div className="flex flex-col gap-6">
         <Logo size="lg" />
         <div>
           <h1 className="m-0 text-display font-black tracking-tight">Every subscription, one calm view</h1>
@@ -56,7 +56,7 @@ export function Welcome() {
           ))}
         </ul>
       </div>
-      <div className="flex flex-col gap-2">
+      <div className="mt-8 flex flex-col gap-2">
         <ButtonLink to="/signup" block>
           Get started
         </ButtonLink>
@@ -82,13 +82,13 @@ export function SignIn() {
     nav('/')
   }
   return (
-    <FlowLayout title="Sign in" back="/welcome">
-      <form onSubmit={submit} noValidate className="flex flex-1 flex-col gap-5">
+    <FlowLayout title="Sign in" back="/welcome" card>
+      <form onSubmit={submit} noValidate className="flex flex-col gap-5">
         <h1 className="m-0 text-title font-bold">Sign in to Tracsub</h1>
         <DemoNote />
         <TextField label="Email" type="email" autoComplete="off" value={email} onChange={(e) => setEmail(e.target.value)} error={error} />
         <TextField label="Password" type="password" autoComplete="off" value={password} onChange={(e) => setPassword(e.target.value)} hint="Any password works in the demo." />
-        <div className="mt-auto flex flex-col gap-2">
+        <div className="mt-2 flex flex-col gap-2">
           <Button type="submit" block>
             Sign in
           </Button>
@@ -124,14 +124,14 @@ export function SignUp() {
     nav('/onboarding/reminders')
   }
   return (
-    <FlowLayout title="Create your account" back="/welcome" step="Step 1 of 3">
-      <form onSubmit={submit} noValidate className="flex flex-1 flex-col gap-5">
+    <FlowLayout title="Create your account" back="/welcome" step="Step 1 of 3" card>
+      <form onSubmit={submit} noValidate className="flex flex-col gap-5">
         <h1 className="m-0 text-title font-bold">Create your account</h1>
         <DemoNote />
         <TextField label="First name" autoComplete="off" value={name} onChange={(e) => setName(e.target.value)} error={errors.name} />
         <TextField label="Email" type="email" autoComplete="off" value={email} onChange={(e) => setEmail(e.target.value)} error={errors.email} />
         <TextField label="Password" type="password" autoComplete="off" value={password} onChange={(e) => setPassword(e.target.value)} error={errors.password} hint="At least 8 characters." />
-        <div className="mt-auto flex flex-col gap-2">
+        <div className="mt-2 flex flex-col gap-2">
           <Button type="submit" block>
             Create account
           </Button>

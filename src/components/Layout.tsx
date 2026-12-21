@@ -210,14 +210,20 @@ export function PageHeader({ title, subtitle, back, actions, tabTitle }: { title
 }
 
 /** Full-screen centered layout for onboarding and flows outside the app shell. */
-export function FlowLayout({ children, step, back, title }: { children: ReactNode; step?: string; back?: string | true; title: string }) {
+export function FlowLayout({ children, step, back, title, card }: { children: ReactNode; step?: string; back?: string | true; title: string; card?: boolean }) {
   const nav = useNavigate()
   useTitle(title)
   useRouteFocus()
   return (
-    <div className="flex min-h-dvh flex-col bg-bg">
-      <div className="mx-auto flex w-full max-w-md flex-1 flex-col px-4 py-4 sm:py-10">
-        <header className="mb-4 flex h-11 items-center justify-between">
+    <div className={`flex min-h-dvh flex-col bg-bg ${card ? 'items-center justify-center px-4 py-6 sm:py-10' : ''}`}>
+      <div
+        className={
+          card
+            ? 'card flex w-full max-w-md flex-col rounded-lg bg-surface p-5 shadow-card sm:p-8'
+            : 'mx-auto flex w-full max-w-md flex-1 flex-col px-4 py-4 sm:py-10'
+        }
+      >
+        <header className={`flex items-center justify-between ${card ? (back || step ? 'mb-4 h-11' : 'sr-only') : 'mb-4 h-11'}`}>
           {back ? (
             <button
               type="button"
